@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <!-- show and hide and viceversa 
+      
+     dom used-->
+    <p id="text"> hello
+        </p>
+
+        <button onclick="toggleText()">
+            Show and Hide 
+        </button>
+
+     <script>
+        function toggleText()
+        {
+            let t=document.getElementById("text");
+            if(t.style.display==="none")
+        {
+            t.style.display="block";
+        }
+        else{
+            t.style.display="none";
+        }
+        }
+     </script>   
+    
+</body>
+</html>
